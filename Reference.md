@@ -3,5 +3,5 @@ https://kheresy.wordpress.com/2012/07/06/multi-thread-programming-in-c-thread-p1
 
 * C++11 并发指南一(C++11 多线程初探)  
 http://www.cnblogs.com/haippy/p/3235560.html
-* Semaphore in c++
+* Semaphore in c++  
  http://stackoverflow.com/questions/4792449/c0x-has-no-semaphores-how-to-synchronize-threads
