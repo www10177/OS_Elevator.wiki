@@ -5,3 +5,5 @@ https://kheresy.wordpress.com/2012/07/06/multi-thread-programming-in-c-thread-p1
 http://www.cnblogs.com/haippy/p/3235560.html
 * Semaphore in c++  
  http://stackoverflow.com/questions/4792449/c0x-has-no-semaphores-how-to-synchronize-threads
+* multithread elevator in java  
+https://github.com/annayliu/Elevator
