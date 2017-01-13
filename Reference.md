@@ -7,3 +7,5 @@ http://www.cnblogs.com/haippy/p/3235560.html
  http://stackoverflow.com/questions/4792449/c0x-has-no-semaphores-how-to-synchronize-threads
 * multithread elevator in java  
 https://github.com/annayliu/Elevator
+* guard lock & unique lock
+http://www.cnblogs.com/haippy/p/3346477.html
